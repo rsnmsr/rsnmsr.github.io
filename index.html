@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roshan's Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#study">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1 id="name">Roshan Kumar</h1>
+      <p id="title">Software Engineer</p>
+      <div class="links">
+        <a id="github-link" href="https://github.com/rsnmsr" target="_blank">GitHub</a>
+        <a id="linkedin-link" href="https://www.linkedin.com/in/rsnmsr" target="_blank">LinkedIn</a>
+        <a id="email-link" href="#contact">Email</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+  <section id="about">
+    <h2>About</h2>
+    <p id="about-text">I am a Software Engineer at Bank of America, where I design and optimize high-performance systems for FX options pricing and risk analytics. My work spans distributed computing, financial systems engineering, and reliability automation. I enjoy solving systems and data-intensive problems, especially where performance, correctness, and scalability intersect.</p>
+    <p>Previously, I completed my M.Tech in Chemical Engineering from IIT Kharagpur, where I applied computational modeling, machine learning, and research-driven problem solving — experience that continues to influence how I approach engineering challenges today. Outside of work, I explore projects in Python, C#, data analytics, and ML, and I’m passionate about building tools that deepen my understanding of system internals and real-world decision workflows.</p>
+  </section>
+  <section id="experience">
+    <h2>Experience</h2>
+    <div id="experience-content">
+      <div class="exp-item">
+        <h3>Bank Of America — Software Engineer 1B</h3>
+        <span>Jul 2022 – Present</span>
+        <ul>
+          <li>Achieved 30% faster complex FXO pricing by engineering parallelizable risk calculators and retiring legacy calculators.</li>
+          <li>Published FX volatility feeds across 350+ currency/cut combinations via FIX API, streamlining distribution.</li>
+          <li>Stress-tested platform throughput at thousands of quotes per minute with a custom benchmarking tool, ensuring compliance readiness.</li>
+          <li>Boosted uptime by 3% through automated failover to Disaster Recovery servers, improving reliability.</li>
+          <li>Reduced testing time by 5% by automating pricing and booking validation with a custom regression framework.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <h3>Byju's — Associate Content Developer</h3>
+        <span>May 2019 – Oct 2019</span>
+        <ul>
+          <li>Authored chemistry curriculum content aligned with learner outcomes.</li>
+          <li>Improved collaboration and event execution through cross-team coordination, enhancing user experience.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="study">
+    <h2>Education</h2>
+    <div class="timeline" id="timeline"><!-- Timeline dots will be rendered here by JS --></div>
+    <div id="education-list">
+      <div class="edu-item" data-institution="IIT Kharagpur" data-degree="M.Tech Chemical Eng." data-range="2020 - 2022" data-grade="CGPA: 8.9/10">
+      </div>
+      <div class="edu-item" data-institution="BIT Mesra" data-degree="B.Tech Chemical Eng." data-range="2015 - 2019" data-grade="CGPA: 7.68/10">
+      </div>
+      <div class="edu-item" data-institution="Shanti Mission Academy, Saharsa" data-degree="Senior Secondary, CBSE Board" data-range="2012 - 2014" data-grade="Percentage: 89%">
+      </div>
+      <div class="edu-item" data-institution="St. Joseph Public School, Dalsighsarai" data-degree="Secondary, CBSE Board" data-range="2010 - 2012" data-grade="CGPA: 9.8/10">
+      </div>
+    </div>
+  </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <div id="projects-content">
+      <div class="project-item">
+        <h3>Version Control App <span class="muted">Nov. 2024</span></h3>
+        <p>Built Git-like CLI utility to explore version control internals; implemented core functionalities including <code>init</code> and <code>commit</code>, and validated robustness with 100+ commits in test runs.</p>
+      </div>
+      <div class="project-item">
+        <h3>Stock Buy/Sell Predictor <span class="muted">Feb. 2023</span></h3>
+        <p>Analyzed complex ticker data and research reports to forecast client buy/sell behavior; trained multiple ML models with ~58% accuracy and optimized preprocessing pipelines using NumPy/Pandas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <div id="publications-content">
+      <div class="publication-item">
+        <strong>Visualization-Based Prediction of Copper Dendrite using C-LSTM</strong> <span class="muted">Aug. 2022</span>
+        <div>Achieved 89% accuracy in predicting electro-deposition growth using convolutional LSTM models; simulated morphology outcomes without physical experiments.</div>
+      </div>
+      <div class="publication-item">
+        <strong>Free Convection in a Square Enclosure from Two Submerged Cylinders</strong> <span class="muted">Jan. 2022</span>
+        <div>Analyzed heat transfer patterns using COMSOL Multiphysics; applied CFD to solve continuity, momentum, and energy equations across parameter ranges.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div id="skills-content">
+      <div><strong>Languages:</strong></div>
+      <div class="skills-grid">
+        <div class="skill-badge">Python</div>
+        <div class="skill-badge">C#</div>
+        <div class="skill-badge">SQL</div>
+        <div class="skill-badge">C/C++ (basic)</div>
+        <div class="skill-badge">Java (basic)</div>
+      </div>
+      <div style="margin-top:0.6em"><strong>Tools & Libraries:</strong></div>
+      <div class="skills-grid">
+        <div class="skill-badge">Git/GitHub</div>
+        <div class="skill-badge">Unix Shell</div>
+        <div class="skill-badge">Ansible</div>
+        <div class="skill-badge">Jenkins (Basic)</div>
+        <div class="skill-badge">NumPy</div>
+        <div class="skill-badge">Pandas</div>
+        <div class="skill-badge">scikit-learn</div>
+        <div class="skill-badge">Keras</div>
+        <div class="skill-badge">TensorFlow</div>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div id="contact-status" class="muted">Contact: <a href="mailto:rkm191185@gmail.com">rkm191185@gmail.com</a></div>
+  </section>
+  <footer>
+    <a href="./roshan_resume.pdf" download>Download Resume (PDF)</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
